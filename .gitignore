@@ -1,0 +1,8 @@
+scanner/build/
+__pycache__/
+.venv/
+*.db
+.env
+uploads/
+uploads/
+test_output.txt

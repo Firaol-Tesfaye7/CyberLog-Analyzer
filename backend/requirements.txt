@@ -1,0 +1,4 @@
+SQLAlchemy>=1.4,<2.1
+Flask>=2.2
+pytest>=7
+reportlab>=3.6
